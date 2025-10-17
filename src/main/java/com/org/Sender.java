@@ -32,8 +32,8 @@ public class Sender {
     public static void main(String[] args) throws Exception {
         // 🔹 HWND из Spy++
         long hwndFormValue   = 0x00000000000A0818L; // форма
-        long hwndTextBoxVal  = 0x00000000000A0876L; // TextBox
-        long hwndButtonVal   = 0x00000000000B0954L; // кнопка
+        long hwndTextBoxVal  = 0x00000000001F05F4L; // TextBox
+        long hwndButtonVal   = 0x0000000000460780L; // кнопка
 
         HWND hwndForm   = new HWND(new Pointer(hwndFormValue));
         HWND hwndText   = new HWND(new Pointer(hwndTextBoxVal));
